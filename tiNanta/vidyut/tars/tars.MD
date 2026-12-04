@@ -1,0 +1,17 @@
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-Nic-san-tiN-akartari__2025-01-11_15-04-16Z__5MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-Nic-san-tiN__2025-01-11_15-04-16Z__7MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-Nic-tiN-akartari__2025-01-11_15-04-16Z__5MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-Nic-tiN__2025-01-11_15-04-16Z__7MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-san-Nic-tiN-akartari__2025-01-11_15-04-16Z__7MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-san-Nic-tiN__2025-01-11_15-04-16Z__9MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-san-akartari__2024-12-30_02-39-48Z__4MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-san-tiN-akartari__2025-01-11_15-04-16Z__6MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-san-tiN__2025-01-11_15-04-16Z__6MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-tiN-akartari__2025-01-11_15-04-16Z__4MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-tiN__2025-01-11_15-04-16Z__5MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-yaN-akartari__2024-12-30_02-39-48Z__3MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-yaN-luk-akartari__2024-12-30_02-39-48Z__4MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-yaN-luk-tiN-akartari__2025-01-12_07-27-02Z__5MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-yaN-luk-tiN__2025-01-12_07-27-02Z__4MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-yaN-tiN-akartari__2025-01-12_07-27-02Z__4MB.tar.gz  
+https://github.com/indic-dict/stardict-sanskrit-vyAkaraNa/releases/download/current/vidyut-yaN-tiN__2025-01-12_07-27-02Z__3MB.tar.gz  
